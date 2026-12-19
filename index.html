@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Personal portfolio of Md. Rafiqul Islam — CSE student, developer, educator and student leader.">
+<title>Md. Rafiqul Islam | Personal Portfolio</title>
+<style>
+:root{--navy:#10243a;--blue:#1d4e89;--gold:#d7a83e;--ink:#172333;--muted:#657386;--paper:#f6f8fb;--white:#fff;--line:#e3e9f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;color:var(--navy);letter-spacing:-.4px}.brand span{color:var(--gold)}
+.navlinks{display:flex;gap:22px;font-size:.9rem;color:#4b5b6e}.navlinks a:hover{color:var(--blue)}
+.hero{background:linear-gradient(120deg,#10243a,#1d4e89);color:white;padding:88px 0 82px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff20;border-radius:50%;right:-110px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}
+.hero-grid{display:grid;grid-template-columns:1.5fr .7fr;gap:55px;align-items:center;position:relative;z-index:1}
+.eyebrow{color:#f1cb72;text-transform:uppercase;letter-spacing:2px;font-size:.76rem;font-weight:700}
+h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.08;letter-spacing:-2px;margin:14px 0}
+.hero p{max-width:650px;color:#e0e9f2;font-size:1.08rem}.roleline{font-weight:650;color:#f5d68b}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:11px 18px;border-radius:8px;font-weight:700;font-size:.92rem;border:1px solid #ffffff65}.btn.primary{background:var(--gold);border-color:var(--gold);color:#172333}.btn:hover{transform:translateY(-1px)}
+.avatar{width:250px;height:300px;border:3px solid #ffffff55;border-radius:18px;overflow:hidden;margin:auto;background:#ffffff0d;box-shadow:0 18px 45px #07182c55}.avatar img{width:100%;height:100%;object-fit:cover;object-position:center 28%;display:block}.avatar strong{display:block;color:white;font-size:1.1rem}.avatar small{display:block;margin-top:8px}
+section{padding:70px 0}.section-head{margin-bottom:28px}.kicker{font-size:.75rem;color:var(--blue);font-weight:800;letter-spacing:1.7px;text-transform:uppercase}.section-head h2{font-size:2rem;line-height:1.2;color:var(--navy);margin:7px 0}.section-head p{color:var(--muted);margin:0;max-width:720px}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}.panel,.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 8px 28px #142c4508}.panel p{margin-top:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:16px}.fact{padding:14px;background:#f5f8fc;border-radius:10px}.fact b{display:block;color:var(--navy);font-size:.88rem}.fact span{font-size:.9rem;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card h3{margin:7px 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted)}.tag{display:inline-block;background:#edf3fa;color:#244e78;border-radius:99px;padding:4px 10px;font-size:.72rem;font-weight:750;margin:0 5px 5px 0}.status{font-size:.72rem;font-weight:800;color:#8a6413;background:#fff5d9;padding:4px 9px;border-radius:99px}
+.timeline{border-left:2px solid #d9e3ee;margin-left:8px;padding-left:22px;display:grid;gap:20px}.entry{position:relative}.entry:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--gold);left:-28px;top:8px}.entry h3{margin:0;color:var(--navy);font-size:1.03rem}.entry .meta{color:var(--blue);font-size:.85rem;font-weight:700}.entry p{margin:5px 0 0;color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{background:white;border:1px solid var(--line);padding:9px 14px;border-radius:9px;color:#34485e;font-weight:650;font-size:.9rem}
+.links{display:flex;gap:12px;flex-wrap:wrap}.linkpill{padding:10px 15px;border:1px solid var(--line);border-radius:9px;background:white;color:var(--blue);font-weight:700}
+footer{background:var(--navy);color:#d7e1ec;padding:30px 0;text-align:center;font-size:.88rem}footer p{margin:4px}
+.note{font-size:.82rem;color:var(--muted);margin-top:16px}
+@media(max-width:760px){.navlinks{display:none}.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.avatar{width:100%;max-width:250px;height:180px}.cards{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav><a class="brand" href="#home">RAFIQ<span>.</span></a><div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid"><div>
+<div class="eyebrow">Personal Portfolio</div>
+<h1>Md. Rafiqul Islam</h1>
+<div class="roleline">Developer · Educator · Student Leader</div>
+<p>I am a Computer Science and Engineering student at Jatiya Kabi Kazi Nazrul Islam University, interested in building practical technology, supporting learners, and creating positive impact through leadership and volunteering.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore My Work</a><a class="btn" href="#contact">Get in Touch</a></div>
+</div><div class="avatar"><img src="assets/profile-photo.png" alt="Professional portrait of Md. Rafiqul Islam"></div></div></section>
+
+<section id="about"><div class="wrap"><div class="section-head"><div class="kicker">Introduction</div><h2>About Me</h2><p>A curious learner with interests spanning technology, education, research and community engagement.</p></div>
+<div class="about-grid"><div class="panel"><p>I am pursuing a B.Sc. in Engineering in Computer Science and Engineering at Jatiya Kabi Kazi Nazrul Islam University (JKKNIU), Bangladesh. Alongside my academic journey, I take part in student organizations, educational initiatives and volunteer activities.</p><p>My interests include software development, problem-solving, research, robotics, teaching and using digital tools to improve everyday processes. I value continuous learning, collaboration and meaningful work.</p></div>
+<div class="panel facts"><div class="fact"><b>Education</b><span>B.Sc. Engg. in CSE</span></div><div class="fact"><b>University</b><span>JKKNIU, Bangladesh</span></div><div class="fact"><b>Session</b><span>2022–2023</span></div><div class="fact"><b>Based in</b><span>Mymensingh, Bangladesh</span></div></div></div></div></section>
+
+<section id="projects" style="background:#eef3f8"><div class="wrap"><div class="section-head"><div class="kicker">Selected Work</div><h2>Projects & Initiatives</h2><p>A selection of academic and practical initiatives. Project status is stated transparently.</p></div>
+<div class="cards">
+<article class="card"><span class="tag">Java · Academic Project</span><span class="status">Academic project</span><h3>Smart Hall Problem Complaint & Management System</h3><p>A proposed university hall-focused system to help residents submit complaints and support more organized complaint tracking and management.</p></article>
+<article class="card"><span class="tag">Next.js · Web Development</span><span class="status">In development</span><h3>BICS Secure Examination System</h3><p>A browser-based examination platform concept focused on practical exam security and a responsive bilingual experience. Development has been explored locally with Next.js.</p></article>
+<article class="card"><span class="tag">Education · Entrepreneurship</span><span class="status">Education initiative</span><h3>Rafiq's Science Care</h3><p>An educational initiative focused on supporting school students in Science and Mathematics through structured teaching and learning resources.</p></article>
+<article class="card"><span class="tag">Community · Education</span><span class="status">Association initiative</span><h3>PUSAK</h3><p>Public University Students Association of Khoksa — an initiative intended to connect public university, engineering university and medical college students from Khoksa.</p></article>
+</div></div></section>
+
+<section id="experience"><div class="wrap"><div class="section-head"><div class="kicker">Leadership & Engagement</div><h2>Experience & Activities</h2><p>Selected organizational responsibilities and community contributions.</p></div>
+<div class="timeline">
+<div class="entry"><h3>Joint Secretary — IT & Digital Affairs</h3><div class="meta">JKKNIU Research Society · 6th Executive Committee</div><p>Contributing to technology and digital affairs within the university research community.</p></div>
+<div class="entry"><h3>Chapter Secretary</h3><div class="meta">SSN JKKNIU Chapter · 2026–2027</div><p>Organizational role in a student chapter engaged in social awareness and community initiatives.</p></div>
+<div class="entry"><h3>General Secretary</h3><div class="meta">CYB JKKNIU Branch · 3rd Executive Committee</div><p>Supporting branch coordination and organizational activities.</p></div>
+<div class="entry"><h3>Family Member Secretary</h3><div class="meta">Badhan JKKNIU Family · From February 2026</div><p>Contributing to student-led volunteer and service activities.</p></div>
+<div class="entry"><h3>Academic Team Member</h3><div class="meta">Bangladesh Mathematical Olympiad · Since December 2023</div><p>Involved in academic activities connected with mathematics learning and outreach.</p></div>
+<div class="entry"><h3>Educator / Tutor</h3><div class="meta">Science & Mathematics · Mymensingh</div><p>Supporting secondary-level learners through individual and small-group tutoring.</p></div>
+</div></div></section>
+
+<section id="skills" style="background:#eef3f8"><div class="wrap"><div class="section-head"><div class="kicker">Capabilities</div><h2>Skills & Interests</h2><p>Areas of practice and continued development; specific proficiency levels can be added after review.</p></div>
+<div class="skills"><span class="skill">C / C++</span><span class="skill">Python</span><span class="skill">Java</span><span class="skill">Web Development</span><span class="skill">Problem Solving</span><span class="skill">Teaching</span><span class="skill">Research Interest</span><span class="skill">Leadership</span><span class="skill">Volunteer Coordination</span><span class="skill">Graphic Design Interest</span></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Connect</div><h2>Let's Connect</h2><p>For collaboration, learning opportunities, projects and professional networking.</p></div>
+<div class="links"><a class="linkpill" href="https://github.com/rafiq-knu" target="_blank" rel="noopener">GitHub ↗</a><a class="linkpill" href="https://www.linkedin.com/in/md-rafiqul-islam-knu/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="linkpill" href="mailto:rafiqulislam.knu@gmail.com">Email ↗</a><a class="linkpill" href="#" aria-label="CV placeholder">CV — add Drive link</a></div>
+<p class="note">Before publishing: add your downloadable CV link, and verify all role titles, dates and project descriptions.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><p>© 2026 Md. Rafiqul Islam. All rights reserved.</p><p>Learning · Building · Contributing</p></div></footer>
+</body></html>
