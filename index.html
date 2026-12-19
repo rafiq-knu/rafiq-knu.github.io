@@ -9,6 +9,10 @@
 <meta property="og:description" content="CSE undergraduate, developer, educator, and student leader at JKKNIU, Bangladesh.">
 <meta property="og:url" content="https://rafiq-knu.github.io/">
 <meta property="og:image" content="https://rafiq-knu.github.io/assets/profile-photo.png">
+<meta property="og:image:alt" content="Portrait of Md. Rafiqul Islam">
+<!-- TODO: make a 1200x630 card in Canva, save as assets/og-card.png, then point og:image and twitter:image to it -->
+<link rel="canonical" href="https://rafiq-knu.github.io/">
+<meta name="theme-color" content="#10243a">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Md. Rafiqul Islam | Personal Portfolio">
 <meta name="twitter:description" content="CSE undergraduate, developer, educator, and student leader at JKKNIU, Bangladesh.">
@@ -18,6 +22,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <title>Md. Rafiqul Islam | Personal Portfolio</title>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Md. Rafiqul Islam",
+ "url":"https://rafiq-knu.github.io/","email":"rafiqulislam.knu@gmail.com",
+ "jobTitle":"CSE Undergraduate",
+ "alumniOf":{"@type":"CollegeOrUniversity","name":"Jatiya Kabi Kazi Nazrul Islam University"},
+ "sameAs":["https://github.com/rafiq-knu","https://www.linkedin.com/in/md-rafiqul-islam-knu/"]}
+</script>
 <style>
 :root{
   --navy:#10243a;
@@ -153,6 +164,19 @@ h1{
 }
 .btn:hover{transform:translateY(-2px);border-color:#fff}
 .btn.primary:hover{background:#e2b64e;border-color:#e2b64e}
+.btn.cv{border-color:var(--gold);color:#f5d68b}
+.skip{
+  position:absolute;
+  left:12px;
+  top:-60px;
+  background:var(--gold);
+  color:#172333;
+  padding:10px 16px;
+  border-radius:8px;
+  font-weight:700;
+  z-index:20;
+}
+.skip:focus{top:10px}
 .avatar{
   width:250px;
   height:300px;
@@ -265,6 +289,9 @@ section.alt{background:var(--alt)}
   border-radius:99px;
   padding:4px 10px;
 }
+.status.active{color:#0f5132;background:#dcf3e6}
+.status.dev{color:#17406e;background:#dce9f9}
+.status.concept{color:#4a5565;background:#e8ecf1}
 .card-link{
   display:inline-flex;
   align-items:center;
@@ -354,13 +381,20 @@ footer{
 }
 footer p{margin:4px 0}
 
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+  .btn:hover,.card:hover,.linkpill:hover{transform:none}
+}
 @media(max-width:760px){
   .navlinks{
     gap:14px;
     overflow-x:auto;
     white-space:nowrap;
     font-size:.82rem;
-    padding-bottom:2px;
+    padding:0 28px 2px 0;
+    -webkit-mask-image:linear-gradient(to right,#000 82%,transparent);
+    mask-image:linear-gradient(to right,#000 82%,transparent);
   }
   .hero{padding:64px 0}
   .hero-grid,.about-grid,.cards{grid-template-columns:1fr}
@@ -375,6 +409,7 @@ footer p{margin:4px 0}
 </style>
 </head>
 <body>
+<a class="skip" href="#about">Skip to content</a>
 <header>
   <div class="wrap">
     <nav aria-label="Primary navigation">
@@ -402,12 +437,12 @@ footer p{margin:4px 0}
         <p>Computer Science and Engineering undergraduate at Jatiya Kabi Kazi Nazrul Islam University (JKKNIU), Bangladesh. I build practical digital tools, mentor secondary-level science students, and lead campus initiatives focused on research, civic engagement, and community service.</p>
         <div class="actions">
           <a class="btn primary" href="#projects">Explore My Work</a>
-          <a class="btn" href="assets/Md-Rafiqul-Islam-CV.pdf" target="_blank" rel="noopener">Download CV</a>
+          <a class="btn cv" href="assets/Md-Rafiqul-Islam-CV.pdf" target="_blank" rel="noopener">Download CV</a>
           <a class="btn" href="#contact">Get in Touch</a>
         </div>
       </div>
       <div class="avatar">
-        <img src="assets/profile-photo.png" alt="Portrait of Md. Rafiqul Islam">
+        <img src="assets/profile-photo.png" alt="Portrait of Md. Rafiqul Islam" width="250" height="300" decoding="async">
       </div>
     </div>
   </section>
@@ -445,23 +480,25 @@ footer p{margin:4px 0}
         <article class="card">
           <div class="badges">
             <span class="tag">Java · OOP</span>
-            <span class="status">Proposed Concept</span>
+            <span class="status concept">Proposed Concept</span>
           </div>
           <h3>Smart Hall Problem Complaint &amp; Management System</h3>
           <p>A university hall management system concept enabling residents to submit maintenance complaints, track resolution status, and streamline administrative follow-up through structured workflows.</p>
+          <!-- Add when ready: <a class="card-link" href="https://github.com/rafiq-knu/REPO" target="_blank" rel="noopener">View on GitHub ↗</a> -->
         </article>
         <article class="card">
           <div class="badges">
             <span class="tag">Next.js · Web Development</span>
-            <span class="status">In Development</span>
+            <span class="status dev">In Development</span>
           </div>
           <h3>BICS Secure Examination System</h3>
           <p>A browser-based online examination platform concept focused on practical exam integrity and a responsive bilingual interface, explored locally using Next.js.</p>
+          <!-- Add when ready: <a class="card-link" href="https://github.com/rafiq-knu/REPO" target="_blank" rel="noopener">View on GitHub ↗</a> <a class="card-link" href="LIVE-DEMO-URL" target="_blank" rel="noopener">Live demo ↗</a> -->
         </article>
         <article class="card">
           <div class="badges">
             <span class="tag">Education · Mentoring</span>
-            <span class="status">Active · 2026</span>
+            <span class="status active">Active · 2026</span>
           </div>
           <h3>Rafiq's Science Care</h3>
           <p>An educational mentoring initiative supporting Class 9, Class 10, and SSC students in Science and Mathematics through structured lessons, problem-solving sessions, and exam-preparation resources.</p>
@@ -469,7 +506,7 @@ footer p{margin:4px 0}
         <article class="card">
           <div class="badges">
             <span class="tag">Community · Civic Network</span>
-            <span class="status">Active · 2026</span>
+            <span class="status active">Active · 2026</span>
           </div>
           <h3>PUSAK (Public University Students Association of Khoksa)</h3>
           <p>A non-political, non-profit student network connecting public university, engineering university, and medical college students from Khoksa to foster peer mentorship, academic guidance, and hometown outreach.</p>
@@ -497,17 +534,17 @@ footer p{margin:4px 0}
           <p>Drafted and standardized the society constitution for an 18-member Executive Committee; directed digital branding and promotional materials including ID cards and event assets. Received the Creative Excellence &amp; Digital Branding Award.</p>
         </div>
         <div class="entry">
-          <h3>Secretary</h3>
+          <h3>Secretary · Socchar Students' Network</h3>
           <div class="meta">Socchar Students' Network (SSN), JKKNIU Chapter · Jan 2026–Present</div>
           <p>Coordinate chapter administration, executive meetings, official correspondence, member outreach, and documentation. Contributed to the chapter profile booklet, the Young Human Rights Defender 1.0 recruitment campaign, and coordination for ICJR-II 2026 at the University of Dhaka.</p>
         </div>
         <div class="entry">
-          <h3>Member Secretary</h3>
+          <h3>Member Secretary · Badhan</h3>
           <div class="meta">Badhan, JKKNIU Family · Feb–Dec 2026</div>
           <p>Directed organizational workflows, executive meetings, and official communications while coordinating voluntary blood-donation drives and community-health awareness initiatives.</p>
         </div>
         <div class="entry">
-          <h3>Secretary</h3>
+          <h3>Secretary · Consumer Youth Bangladesh</h3>
           <div class="meta">Consumer Youth Bangladesh (CYB), JKKNIU Branch, 3rd Executive Committee · 2026–Present</div>
           <p>Coordinate branch-level operations, member engagement, and consumer-rights and community-service initiatives across campus.</p>
         </div>
